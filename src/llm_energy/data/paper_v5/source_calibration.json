@@ -1,0 +1,32 @@
+{
+  "schema": "whole_model_residual_v3",
+  "operator_registry_sha256": "a514a38e8c7ca5b8847a7a10e39d7600ec87f12b88f5c289b2698d307cc75640",
+  "aggregation_profile": "semantic_evidence_v5",
+  "aggregation_signature": "d7086f9f272bf8f97fc86c83053daa274d340b2379316f3db5a5f4a715d7dcbd",
+  "runtime_signature": "965c448ae0ed474afce8da5211643e3e6eba3247fc6ade417e634d79397644f5",
+  "fit": {
+    "form": "hN",
+    "loss": "mse",
+    "terms": [
+      "h_n"
+    ],
+    "coefficients": [
+      2.294803618996333e-07
+    ],
+    "rank": 1,
+    "condition_number": 1.0,
+    "n_training_rows": 14,
+    "n_training_models": 7
+  },
+  "training_models": [
+    "deepseek-coder-7b-instruct-v1.5",
+    "gemma-2-2b-it",
+    "llama-3.1-8b-instruct",
+    "mistral-7b-instruct-v0.3",
+    "opt-125m",
+    "qwen3-0.6b",
+    "tinyllama-1.1b-chat-v1.0"
+  ],
+  "status": "all supplied reference models used for calibration; held-out scores are stored separately",
+  "reference_sha256": "bdb3841d3708fa197880fe79af40ae58aba5104e839956f4cd91eb45764283bf"
+}

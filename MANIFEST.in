@@ -1,0 +1,13 @@
+include README.md AGENTS.md .gitignore .gitattributes
+include CHANGELOG.md CONTRIBUTING.md
+recursive-include examples *.json *.csv
+recursive-include experiments *.py
+recursive-include docs *.md *.json
+recursive-include tests *.py
+recursive-include tools *.py
+recursive-include .github/workflows *.yml
+recursive-include src/llm_energy/data/paper_v5 *.json *.csv *.gz *.txt
+global-exclude __pycache__ *.py[cod]
+prune output
+prune build
+prune dist

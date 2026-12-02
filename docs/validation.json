@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "tests": "37 passed in 4.66s",
+  "scan_import_rows_verified": 1368,
+  "operator_refit_smoke_keys": [
+    "ADD"
+  ],
+  "ablation_predictions_verified": 98,
+  "five_model_cases_verified": 42,
+  "polynomial_fits_verified": 48,
+  "wheel": "llm_energy_reconstruction-0.1.0-py3-none-any.whl",
+  "installation_mode": "pip --target; workspace-local TEMP/TMP for inherited Windows file permissions",
+  "installed_wheel_replay": {
+    "status": "passed",
+    "models": 7,
+    "conditions": 14,
+    "graph_calls": 26074,
+    "function_entries": 26,
+    "scan_records": 1368,
+    "window_references_verified": 14,
+    "max_prediction_difference_j": 4.440892098500626e-16,
+    "held_out_mae_j": 0.11782755363587437,
+    "coefficient": 2.294803618996333e-07,
+    "scope": "offline archived replay; no new GPU measurement or operator refit"
+  },
+  "protected_files_unchanged": 162,
+  "gpu_acquisition_performed": false,
+  "github_write_performed": false,
+  "pytest_exit_code": 0,
+  "environment_note": "Anaconda pyreadline emitted a cleanup warning after successful tests; see the local tests.log"
+}

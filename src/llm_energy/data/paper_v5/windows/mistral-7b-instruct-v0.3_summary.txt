@@ -1,0 +1,175 @@
+Model: Mistral-7B-Instruct-v0.3
+Prompt: "What's the capital of France?"
+Answer: "Paris, in the capital of the capital of the capital of the's capital of the of the"
+Prompt tokens: 9  |  Generated tokens: 20
+
+Phase                     Ops           FLOPs    Mem(MB)       AI
+----------------------------------------------------------------
+Prefill                  2187 128,094,640,713   14492.78     8.84
+Decode x20               2187 284,569,888,020  285137.25     1.00
+----------------------------------------------------------------
+Total                   45927 412,664,528,733  299630.03
+
+Layer hierarchy (32 blocks):
+  Mistral-7B-Instruct-v0.3 [model] (3243 ops)
+    layer_0 [embedding] (36 ops)
+    layer_1 [transformer_block] (66 ops)
+      layer_1_attn [attention] (10 ops)
+      layer_1_mlp [mlp] (23 ops)
+    layer_2 [other] (35 ops)
+    layer_3 [transformer_block] (66 ops)
+      layer_3_attn [attention] (10 ops)
+      layer_3_mlp [mlp] (23 ops)
+    layer_4 [other] (35 ops)
+    layer_5 [transformer_block] (66 ops)
+      layer_5_attn [attention] (10 ops)
+      layer_5_mlp [mlp] (23 ops)
+    layer_6 [other] (35 ops)
+    layer_7 [transformer_block] (66 ops)
+      layer_7_attn [attention] (10 ops)
+      layer_7_mlp [mlp] (23 ops)
+    layer_8 [other] (35 ops)
+    layer_9 [transformer_block] (66 ops)
+      layer_9_attn [attention] (10 ops)
+      layer_9_mlp [mlp] (23 ops)
+    layer_10 [other] (35 ops)
+    layer_11 [transformer_block] (66 ops)
+      layer_11_attn [attention] (10 ops)
+      layer_11_mlp [mlp] (23 ops)
+    layer_12 [other] (35 ops)
+    layer_13 [transformer_block] (66 ops)
+      layer_13_attn [attention] (10 ops)
+      layer_13_mlp [mlp] (23 ops)
+    layer_14 [other] (35 ops)
+    layer_15 [transformer_block] (66 ops)
+      layer_15_attn [attention] (10 ops)
+      layer_15_mlp [mlp] (23 ops)
+    layer_16 [other] (35 ops)
+    layer_17 [transformer_block] (66 ops)
+      layer_17_attn [attention] (10 ops)
+      layer_17_mlp [mlp] (23 ops)
+    layer_18 [other] (35 ops)
+    layer_19 [transformer_block] (66 ops)
+      layer_19_attn [attention] (10 ops)
+      layer_19_mlp [mlp] (23 ops)
+    layer_20 [other] (35 ops)
+    layer_21 [transformer_block] (66 ops)
+      layer_21_attn [attention] (10 ops)
+      layer_21_mlp [mlp] (23 ops)
+    layer_22 [other] (35 ops)
+    layer_23 [transformer_block] (66 ops)
+      layer_23_attn [attention] (10 ops)
+      layer_23_mlp [mlp] (23 ops)
+    layer_24 [other] (35 ops)
+    layer_25 [transformer_block] (66 ops)
+      layer_25_attn [attention] (10 ops)
+      layer_25_mlp [mlp] (23 ops)
+    layer_26 [other] (35 ops)
+    layer_27 [transformer_block] (66 ops)
+      layer_27_attn [attention] (10 ops)
+      layer_27_mlp [mlp] (23 ops)
+    layer_28 [other] (35 ops)
+    layer_29 [transformer_block] (66 ops)
+      layer_29_attn [attention] (10 ops)
+      layer_29_mlp [mlp] (23 ops)
+    layer_30 [other] (35 ops)
+    layer_31 [transformer_block] (66 ops)
+      layer_31_attn [attention] (10 ops)
+      layer_31_mlp [mlp] (23 ops)
+    layer_32 [other] (35 ops)
+    layer_33 [transformer_block] (66 ops)
+      layer_33_attn [attention] (10 ops)
+      layer_33_mlp [mlp] (23 ops)
+    layer_34 [other] (35 ops)
+    layer_35 [transformer_block] (66 ops)
+      layer_35_attn [attention] (10 ops)
+      layer_35_mlp [mlp] (23 ops)
+    layer_36 [other] (35 ops)
+    layer_37 [transformer_block] (66 ops)
+      layer_37_attn [attention] (10 ops)
+      layer_37_mlp [mlp] (23 ops)
+    layer_38 [other] (35 ops)
+    layer_39 [transformer_block] (66 ops)
+      layer_39_attn [attention] (10 ops)
+      layer_39_mlp [mlp] (23 ops)
+    layer_40 [other] (35 ops)
+    layer_41 [transformer_block] (66 ops)
+      layer_41_attn [attention] (10 ops)
+      layer_41_mlp [mlp] (23 ops)
+    layer_42 [other] (35 ops)
+    layer_43 [transformer_block] (66 ops)
+      layer_43_attn [attention] (10 ops)
+      layer_43_mlp [mlp] (23 ops)
+    layer_44 [other] (35 ops)
+    layer_45 [transformer_block] (66 ops)
+      layer_45_attn [attention] (10 ops)
+      layer_45_mlp [mlp] (23 ops)
+    layer_46 [other] (35 ops)
+    layer_47 [transformer_block] (66 ops)
+      layer_47_attn [attention] (10 ops)
+      layer_47_mlp [mlp] (23 ops)
+    layer_48 [other] (35 ops)
+    layer_49 [transformer_block] (66 ops)
+      layer_49_attn [attention] (10 ops)
+      layer_49_mlp [mlp] (23 ops)
+    layer_50 [other] (35 ops)
+    layer_51 [transformer_block] (66 ops)
+      layer_51_attn [attention] (10 ops)
+      layer_51_mlp [mlp] (23 ops)
+    layer_52 [other] (35 ops)
+    layer_53 [transformer_block] (66 ops)
+      layer_53_attn [attention] (10 ops)
+      layer_53_mlp [mlp] (23 ops)
+    layer_54 [other] (35 ops)
+    layer_55 [transformer_block] (66 ops)
+      layer_55_attn [attention] (10 ops)
+      layer_55_mlp [mlp] (23 ops)
+    layer_56 [other] (35 ops)
+    layer_57 [transformer_block] (66 ops)
+      layer_57_attn [attention] (10 ops)
+      layer_57_mlp [mlp] (23 ops)
+    layer_58 [other] (35 ops)
+    layer_59 [transformer_block] (66 ops)
+      layer_59_attn [attention] (10 ops)
+      layer_59_mlp [mlp] (23 ops)
+    layer_60 [other] (35 ops)
+    layer_61 [transformer_block] (66 ops)
+      layer_61_attn [attention] (10 ops)
+      layer_61_mlp [mlp] (23 ops)
+    layer_62 [other] (35 ops)
+    layer_63 [transformer_block] (66 ops)
+      layer_63_attn [attention] (10 ops)
+      layer_63_mlp [mlp] (23 ops)
+    lm_head [lm_head] (10 ops)
+
+Parallelism:  Max=14 ops/level, Avg=2.83, Critical=1547 steps
+KV cache:    32 layers, 190 cross-input edges
+Roofline:    Prefill AI=8.84, MEMORY BOUND (vs H100)
+    GPU time: Prefill=31.33ms, Decode=30.97ms
+    GPU memory: 0MB
+    Achieved BW: 462 GB/s (14% of H100)
+    Throughput: 645.8 tokens/s
+
+  Operator                      Count
+  -----------------------------------
+  MUL                             772
+  GEMM                            578
+  RESHAPE                         576
+  ADD                             450
+  TRANSPOSE                       320
+  CAST                            260
+  SLICE                           256
+  POW                             130
+  REDUCEMEAN                      130
+  SQRT                            130
+  RECIPROCAL                      130
+  NEG                             128
+  CAT                             128
+  EXPAND                          128
+  SOFTMAX                          64
+  ISNAN                            64
+  WHERE                            64
+  SIGMOID                          64
+  EMBEDDING                         2
+  -----------------------------------
+  Total                          4374

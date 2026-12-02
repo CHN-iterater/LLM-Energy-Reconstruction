@@ -1,0 +1,156 @@
+Model: gemma-2-2b-it
+Prompt: "What's the capital of France?"
+Answer: "* 
+    
+ 
+ 
+the deal with you can you could you'"
+Prompt tokens: 9  |  Generated tokens: 20
+
+Phase                     Ops           FLOPs    Mem(MB)       AI
+----------------------------------------------------------------
+Prefill                  2408  47,077,264,017    5492.04     8.57
+Decode x20               2408 104,581,863,860  105166.69     0.99
+----------------------------------------------------------------
+Total                   50568 151,659,127,877  110658.73
+
+Layer hierarchy (26 blocks):
+  gemma-2-2b-it [model] (3890 ops)
+    layer_0 [embedding] (38 ops)
+    layer_1 [transformer_block] (114 ops)
+      layer_1_attn [attention] (10 ops)
+      layer_1_mlp [mlp] (47 ops)
+    layer_2 [other] (35 ops)
+    layer_3 [transformer_block] (114 ops)
+      layer_3_attn [attention] (10 ops)
+      layer_3_mlp [mlp] (47 ops)
+    layer_4 [other] (35 ops)
+    layer_5 [transformer_block] (114 ops)
+      layer_5_attn [attention] (10 ops)
+      layer_5_mlp [mlp] (47 ops)
+    layer_6 [other] (35 ops)
+    layer_7 [transformer_block] (114 ops)
+      layer_7_attn [attention] (10 ops)
+      layer_7_mlp [mlp] (47 ops)
+    layer_8 [other] (35 ops)
+    layer_9 [transformer_block] (114 ops)
+      layer_9_attn [attention] (10 ops)
+      layer_9_mlp [mlp] (47 ops)
+    layer_10 [other] (35 ops)
+    layer_11 [transformer_block] (114 ops)
+      layer_11_attn [attention] (10 ops)
+      layer_11_mlp [mlp] (47 ops)
+    layer_12 [other] (35 ops)
+    layer_13 [transformer_block] (114 ops)
+      layer_13_attn [attention] (10 ops)
+      layer_13_mlp [mlp] (47 ops)
+    layer_14 [other] (35 ops)
+    layer_15 [transformer_block] (114 ops)
+      layer_15_attn [attention] (10 ops)
+      layer_15_mlp [mlp] (47 ops)
+    layer_16 [other] (35 ops)
+    layer_17 [transformer_block] (114 ops)
+      layer_17_attn [attention] (10 ops)
+      layer_17_mlp [mlp] (47 ops)
+    layer_18 [other] (35 ops)
+    layer_19 [transformer_block] (114 ops)
+      layer_19_attn [attention] (10 ops)
+      layer_19_mlp [mlp] (47 ops)
+    layer_20 [other] (35 ops)
+    layer_21 [transformer_block] (114 ops)
+      layer_21_attn [attention] (10 ops)
+      layer_21_mlp [mlp] (47 ops)
+    layer_22 [other] (35 ops)
+    layer_23 [transformer_block] (114 ops)
+      layer_23_attn [attention] (10 ops)
+      layer_23_mlp [mlp] (47 ops)
+    layer_24 [other] (35 ops)
+    layer_25 [transformer_block] (114 ops)
+      layer_25_attn [attention] (10 ops)
+      layer_25_mlp [mlp] (47 ops)
+    layer_26 [other] (35 ops)
+    layer_27 [transformer_block] (114 ops)
+      layer_27_attn [attention] (10 ops)
+      layer_27_mlp [mlp] (47 ops)
+    layer_28 [other] (35 ops)
+    layer_29 [transformer_block] (114 ops)
+      layer_29_attn [attention] (10 ops)
+      layer_29_mlp [mlp] (47 ops)
+    layer_30 [other] (35 ops)
+    layer_31 [transformer_block] (114 ops)
+      layer_31_attn [attention] (10 ops)
+      layer_31_mlp [mlp] (47 ops)
+    layer_32 [other] (35 ops)
+    layer_33 [transformer_block] (114 ops)
+      layer_33_attn [attention] (10 ops)
+      layer_33_mlp [mlp] (47 ops)
+    layer_34 [other] (35 ops)
+    layer_35 [transformer_block] (114 ops)
+      layer_35_attn [attention] (10 ops)
+      layer_35_mlp [mlp] (47 ops)
+    layer_36 [other] (35 ops)
+    layer_37 [transformer_block] (114 ops)
+      layer_37_attn [attention] (10 ops)
+      layer_37_mlp [mlp] (47 ops)
+    layer_38 [other] (35 ops)
+    layer_39 [transformer_block] (114 ops)
+      layer_39_attn [attention] (10 ops)
+      layer_39_mlp [mlp] (47 ops)
+    layer_40 [other] (35 ops)
+    layer_41 [transformer_block] (114 ops)
+      layer_41_attn [attention] (10 ops)
+      layer_41_mlp [mlp] (47 ops)
+    layer_42 [other] (35 ops)
+    layer_43 [transformer_block] (114 ops)
+      layer_43_attn [attention] (10 ops)
+      layer_43_mlp [mlp] (47 ops)
+    layer_44 [other] (35 ops)
+    layer_45 [transformer_block] (114 ops)
+      layer_45_attn [attention] (10 ops)
+      layer_45_mlp [mlp] (47 ops)
+    layer_46 [other] (35 ops)
+    layer_47 [transformer_block] (114 ops)
+      layer_47_attn [attention] (10 ops)
+      layer_47_mlp [mlp] (47 ops)
+    layer_48 [other] (35 ops)
+    layer_49 [transformer_block] (114 ops)
+      layer_49_attn [attention] (10 ops)
+      layer_49_mlp [mlp] (47 ops)
+    layer_50 [other] (35 ops)
+    layer_51 [transformer_block] (114 ops)
+      layer_51_attn [attention] (10 ops)
+      layer_51_mlp [mlp] (47 ops)
+    lm_head [lm_head] (13 ops)
+
+Parallelism:  Max=14 ops/level, Avg=2.55, Critical=1887 steps
+KV cache:    26 layers, 190 cross-input edges
+Roofline:    Prefill AI=8.57, MEMORY BOUND (vs H100)
+    GPU time: Prefill=40.17ms, Decode=46.38ms
+    GPU memory: 0MB
+    Achieved BW: 124 GB/s (4% of H100)
+    Throughput: 431.2 tokens/s
+
+  Operator                      Count
+  -----------------------------------
+  MUL                             996
+  ADD                             574
+  GEMM                            470
+  RESHAPE                         468
+  CAST                            420
+  POW                             262
+  TRANSPOSE                       262
+  REDUCEMEAN                      210
+  SQRT                            210
+  RECIPROCAL                      210
+  SLICE                           208
+  NEG                             104
+  CAT                             104
+  EXPAND                          104
+  TANH                             54
+  SOFTMAX                          52
+  ISNAN                            52
+  WHERE                            52
+  EMBEDDING                         2
+  DIV                               2
+  -----------------------------------
+  Total                          4816

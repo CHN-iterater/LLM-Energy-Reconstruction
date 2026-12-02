@@ -1,0 +1,41 @@
+{
+  "schema": "llm_energy_calibration_v1",
+  "package_version": "0.1.0",
+  "operator_registry_sha256": "a514a38e8c7ca5b8847a7a10e39d7600ec87f12b88f5c289b2698d307cc75640",
+  "aggregation_profile": "semantic_evidence_v5",
+  "aggregation_signature": "d7086f9f272bf8f97fc86c83053daa274d340b2379316f3db5a5f4a715d7dcbd",
+  "implementation_signature": "56f1eaffac1e733b5c7b8e7731aa632806812fb5b81f4d70a4990fffa54da1a5",
+  "reference_sha256": "bdb3841d3708fa197880fe79af40ae58aba5104e839956f4cd91eb45764283bf",
+  "fit": {
+    "form": "hN",
+    "loss": "mse",
+    "terms": [
+      "h_n"
+    ],
+    "coefficients": [
+      2.2948036189963324e-07
+    ],
+    "rank": 1,
+    "condition_number": 1.0,
+    "n_training_rows": 14,
+    "n_training_models": 7
+  },
+  "training_models": [
+    "deepseek-coder-7b-instruct-v1.5",
+    "gemma-2-2b-it",
+    "llama-3.1-8b-instruct",
+    "mistral-7b-instruct-v0.3",
+    "opt-125m",
+    "qwen3-0.6b",
+    "tinyllama-1.1b-chat-v1.0"
+  ],
+  "status": "all supplied reference models used for calibration; held-out predictions are separate",
+  "provenance": {
+    "action": "code migration with recalibration on unchanged archived inputs",
+    "legacy_calibration_sha256": "265e548064efa7cb83a831f0ebf09b7523115efc70215a390a3472142690cb03",
+    "legacy_runtime_signature": "965c448ae0ed474afce8da5211643e3e6eba3247fc6ade417e634d79397644f5",
+    "legacy_reference_sha256": "bdb3841d3708fa197880fe79af40ae58aba5104e839956f4cd91eb45764283bf",
+    "legacy_coefficient": 2.294803618996333e-07,
+    "source_manifest": "docs/source_manifest.json"
+  }
+}

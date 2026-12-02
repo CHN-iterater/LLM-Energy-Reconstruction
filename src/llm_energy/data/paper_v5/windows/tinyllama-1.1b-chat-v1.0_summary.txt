@@ -1,0 +1,134 @@
+Model: TinyLlama-1.1B-Chat-v1.0
+Prompt: "What's the capital of France?"
+Answer: ""
+Prompt tokens: 9  |  Generated tokens: 1
+
+Phase                     Ops           FLOPs    Mem(MB)       AI
+----------------------------------------------------------------
+Prefill                  1507  18,636,887,061    2153.61     8.65
+Decode x1                1507   2,069,289,645    2078.28     1.00
+----------------------------------------------------------------
+Total                    3014  20,706,176,706    4231.89
+
+Layer hierarchy (22 blocks):
+  TinyLlama-1.1B-Chat-v1.0 [model] (2233 ops)
+    layer_0 [embedding] (36 ops)
+    layer_1 [transformer_block] (66 ops)
+      layer_1_attn [attention] (10 ops)
+      layer_1_mlp [mlp] (23 ops)
+    layer_2 [other] (35 ops)
+    layer_3 [transformer_block] (66 ops)
+      layer_3_attn [attention] (10 ops)
+      layer_3_mlp [mlp] (23 ops)
+    layer_4 [other] (35 ops)
+    layer_5 [transformer_block] (66 ops)
+      layer_5_attn [attention] (10 ops)
+      layer_5_mlp [mlp] (23 ops)
+    layer_6 [other] (35 ops)
+    layer_7 [transformer_block] (66 ops)
+      layer_7_attn [attention] (10 ops)
+      layer_7_mlp [mlp] (23 ops)
+    layer_8 [other] (35 ops)
+    layer_9 [transformer_block] (66 ops)
+      layer_9_attn [attention] (10 ops)
+      layer_9_mlp [mlp] (23 ops)
+    layer_10 [other] (35 ops)
+    layer_11 [transformer_block] (66 ops)
+      layer_11_attn [attention] (10 ops)
+      layer_11_mlp [mlp] (23 ops)
+    layer_12 [other] (35 ops)
+    layer_13 [transformer_block] (66 ops)
+      layer_13_attn [attention] (10 ops)
+      layer_13_mlp [mlp] (23 ops)
+    layer_14 [other] (35 ops)
+    layer_15 [transformer_block] (66 ops)
+      layer_15_attn [attention] (10 ops)
+      layer_15_mlp [mlp] (23 ops)
+    layer_16 [other] (35 ops)
+    layer_17 [transformer_block] (66 ops)
+      layer_17_attn [attention] (10 ops)
+      layer_17_mlp [mlp] (23 ops)
+    layer_18 [other] (35 ops)
+    layer_19 [transformer_block] (66 ops)
+      layer_19_attn [attention] (10 ops)
+      layer_19_mlp [mlp] (23 ops)
+    layer_20 [other] (35 ops)
+    layer_21 [transformer_block] (66 ops)
+      layer_21_attn [attention] (10 ops)
+      layer_21_mlp [mlp] (23 ops)
+    layer_22 [other] (35 ops)
+    layer_23 [transformer_block] (66 ops)
+      layer_23_attn [attention] (10 ops)
+      layer_23_mlp [mlp] (23 ops)
+    layer_24 [other] (35 ops)
+    layer_25 [transformer_block] (66 ops)
+      layer_25_attn [attention] (10 ops)
+      layer_25_mlp [mlp] (23 ops)
+    layer_26 [other] (35 ops)
+    layer_27 [transformer_block] (66 ops)
+      layer_27_attn [attention] (10 ops)
+      layer_27_mlp [mlp] (23 ops)
+    layer_28 [other] (35 ops)
+    layer_29 [transformer_block] (66 ops)
+      layer_29_attn [attention] (10 ops)
+      layer_29_mlp [mlp] (23 ops)
+    layer_30 [other] (35 ops)
+    layer_31 [transformer_block] (66 ops)
+      layer_31_attn [attention] (10 ops)
+      layer_31_mlp [mlp] (23 ops)
+    layer_32 [other] (35 ops)
+    layer_33 [transformer_block] (66 ops)
+      layer_33_attn [attention] (10 ops)
+      layer_33_mlp [mlp] (23 ops)
+    layer_34 [other] (35 ops)
+    layer_35 [transformer_block] (66 ops)
+      layer_35_attn [attention] (10 ops)
+      layer_35_mlp [mlp] (23 ops)
+    layer_36 [other] (35 ops)
+    layer_37 [transformer_block] (66 ops)
+      layer_37_attn [attention] (10 ops)
+      layer_37_mlp [mlp] (23 ops)
+    layer_38 [other] (35 ops)
+    layer_39 [transformer_block] (66 ops)
+      layer_39_attn [attention] (10 ops)
+      layer_39_mlp [mlp] (23 ops)
+    layer_40 [other] (35 ops)
+    layer_41 [transformer_block] (66 ops)
+      layer_41_attn [attention] (10 ops)
+      layer_41_mlp [mlp] (23 ops)
+    layer_42 [other] (35 ops)
+    layer_43 [transformer_block] (66 ops)
+      layer_43_attn [attention] (10 ops)
+      layer_43_mlp [mlp] (23 ops)
+    lm_head [lm_head] (10 ops)
+
+Parallelism:  Max=14 ops/level, Avg=2.82, Critical=1067 steps
+Roofline:    Prefill AI=8.65, MEMORY BOUND (vs H100)
+    GPU time: Prefill=24.30ms, Decode=19.73ms
+    GPU memory: 0MB
+    Achieved BW: 96 GB/s (3% of H100)
+    Throughput: 50.7 tokens/s
+
+  Operator                      Count
+  -----------------------------------
+  MUL                             532
+  GEMM                            398
+  RESHAPE                         396
+  ADD                             310
+  TRANSPOSE                       220
+  CAST                            180
+  SLICE                           176
+  POW                              90
+  REDUCEMEAN                       90
+  SQRT                             90
+  RECIPROCAL                       90
+  NEG                              88
+  CAT                              88
+  EXPAND                           88
+  SOFTMAX                          44
+  ISNAN                            44
+  WHERE                            44
+  SIGMOID                          44
+  EMBEDDING                         2
+  -----------------------------------
+  Total                          3014

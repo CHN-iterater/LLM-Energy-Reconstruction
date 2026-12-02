@@ -1,0 +1,70 @@
+{
+  "status": "passed_for_cpu_application_scope",
+  "environment": {
+    "os": "Windows",
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3",
+    "pandas": "2.3.3",
+    "pytest": "8.4.2"
+  },
+  "automated_tests": 41,
+  "lint": "passed",
+  "full_operator_refit": {
+    "functions": 26,
+    "scan_records": 1368,
+    "identical_model_dictionaries": 26,
+    "max_relative_energy_difference": 0.0
+  },
+  "archived_replay": {
+    "status": "passed",
+    "models": 7,
+    "conditions": 14,
+    "graph_calls": 26074,
+    "function_entries": 26,
+    "scan_records": 1368,
+    "window_references_verified": 14,
+    "max_prediction_difference_j": 4.440892098500626e-16,
+    "held_out_mae_j": 0.11782755363587437,
+    "coefficient": 2.294803618996333e-07,
+    "scope": "offline archived replay; no new GPU measurement or operator refit"
+  },
+  "custom_registry_calibration_prediction_conditions": 14,
+  "workbook_import_rows_verified": 1368,
+  "ablation_predictions_verified": 98,
+  "training_composition_cases_verified": 42,
+  "polynomial_fits_verified": 48,
+  "experiments_completed": [
+    "reproduce_paper.py",
+    "structure_ablation.py",
+    "training_composition.py",
+    "plot_evaluation.py"
+  ],
+  "git_export_tests": 41,
+  "git_tree_tested": "6ea3c0a18aaa928da752db6407b4b9b8dd75f7e2",
+  "source_distribution": {
+    "name": "llm_energy_reconstruction-0.1.0.tar.gz",
+    "sha256": "e352ce32f998269547f74b2ca1e2c47fd28553b62f7ef06a2684192c8f63bd3e",
+    "required_example_experiment_doc_paths_present": true
+  },
+  "wheel": {
+    "name": "llm_energy_reconstruction-0.1.0-py3-none-any.whl",
+    "sha256": "0028c73cbb4693a3e8263cb855678a55c09db2af7d10c50adfd72206830b000b",
+    "built_from_sdist": true,
+    "installed_and_imported_away_from_source": true
+  },
+  "installed_console_commands_passed": [
+    "help",
+    "verify",
+    "predict",
+    "extract-operators",
+    "estimate-table",
+    "evaluate"
+  ],
+  "guarded_application_checks": "passed with Python socket and subprocess operations denied; local OS-version query uses sys.getwindowsversion",
+  "native_release_wrapper": "follow-up blocked by automatic review for Visual Studio telemetry risk; uninterrupted success not claimed",
+  "ci_on_github": "configured, not run",
+  "gpu_measurement": "excluded at user request",
+  "protected_files_unchanged": 162,
+  "github_push_performed": false
+}

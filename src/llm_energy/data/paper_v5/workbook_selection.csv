@@ -1,0 +1,27 @@
+﻿formula_key,family,parameters_json,coefficient_source,measurement_workbook,time_unit,power_unit,source_energy_unit,paper_energy_unit
+SOFTMAX,asymmetric,"{""b"": 0.00384187, ""Pmin"": 48.1421, ""Pmax"": 570.69, ""d"": 13.0659, ""aN"": 1.72302e-06, ""aM"": 2.91939e-06, ""aMN"": 2.58744e-11, ""cN"": -0.755547, ""cM"": -0.442078}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,softmax_result_asymmetric.xlsx,ms,W,mJ,J
+WHERE,symmetric,"{""a"": 3.178e-09, ""b"": 0.0108666, ""Pmin"": 61.6106, ""Pmax"": 393.398, ""c"": -1.53998, ""d"": 33.416}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,where_result.xlsx,ms,W,mJ,J
+RELU,symmetric,"{""a"": 1.29281e-09, ""b"": 0.00523392, ""Pmin"": 64.3431, ""Pmax"": 421.677, ""c"": -1.20796, ""d"": 26.8245}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,relu_result.xlsx,ms,W,mJ,J
+TRANSPOSE,symmetric,"{""a"": 7.2924e-09, ""b"": 0.00753521, ""Pmin"": 51.4168, ""Pmax"": 406.984, ""c"": -0.758696, ""d"": 15.2999}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,transpose_result.xlsx,ms,W,mJ,J
+TANH,symmetric,"{""a"": 1.34214e-09, ""b"": 0.00499552, ""Pmin"": 56.3172, ""Pmax"": 553.536, ""c"": -1.00828, ""d"": 22.1186}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,tanh_result.xlsx,ms,W,mJ,J
+CAST,symmetric,"{""a"": 4.89748e-09, ""b"": 0.0117041, ""Pmin"": 55.116, ""Pmax"": 364.295, ""c"": -1.09685, ""d"": 23.5387}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,cast_result.xlsx,ms,W,mJ,J
+NEG,symmetric,"{""a"": 1.29882e-09, ""b"": 0.00485478, ""Pmin"": 58.2715, ""Pmax"": 390.255, ""c"": -1.23136, ""d"": 27.3271}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,neg_result.xlsx,ms,W,mJ,J
+RESHAPE,constant,"{""t_avg"": 0.00178114, ""P_avg"": 48.6435}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,reshape_result_constant.xlsx,ms,W,mJ,J
+GEMM,3d,"{""a"": 3.09522e-12, ""b"": 0.058869, ""Pmin"": 72.6671, ""Pmax"": 550.332, ""c"": -0.499277, ""d"": 14.0645}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,gemm_result_3d.xlsx,ms,W,mJ,J
+REDUCEMEAN,asymmetric,"{""b"": 0.0116988, ""Pmin"": 61.9219, ""Pmax"": 467.778, ""d"": 20.038, ""aN"": 7.34328e-07, ""aM"": 6.47576e-07, ""aMN"": 2.49611e-11, ""cN"": -0.672083, ""cM"": -0.972062}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,reducemean_result_asymmetric.xlsx,ms,W,mJ,J
+MUL,symmetric,"{""a"": 1.91877e-09, ""b"": 0.00485007, ""Pmin"": 57.7616, ""Pmax"": 402.096, ""c"": -1.33557, ""d"": 28.8748}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,mul_result.xlsx,ms,W,mJ,J
+TRANSPOSE2RESHAPE,constant,"{""t_avg"": 0.00268636, ""P_avg"": 53.5681}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,transpose2reshape_result_constant.xlsx,ms,W,mJ,J
+RECIPROCAL,symmetric,"{""a"": 3.91462e-09, ""b"": 0.0157049, ""Pmin"": 63.4888, ""Pmax"": 430.83, ""c"": -1.18387, ""d"": 26.1887}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,reciprocal_result.xlsx,ms,W,mJ,J
+SQRT,symmetric,"{""a"": 3.91666e-09, ""b"": 0.0150007, ""Pmin"": 62.309, ""Pmax"": 430.164, ""c"": -1.09706, ""d"": 24.2661}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,sqrt_result.xlsx,ms,W,mJ,J
+ISNAN,symmetric,"{""a"": 9.57676e-10, ""b"": 0.00483714, ""Pmin"": 56.9498, ""Pmax"": 427.538, ""c"": -1.12089, ""d"": 25.3951}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,isnan_result.xlsx,ms,W,mJ,J
+LINEAR,3d,"{""a"": 3.53285e-12, ""b"": 0.0103349, ""Pmin"": 93.7326, ""Pmax"": 519.756, ""c"": -1.58347, ""d"": 47.3039}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,linear_result_3d.xlsx,ms,W,mJ,J
+ERF,symmetric,"{""a"": 1.34214e-09, ""b"": 0.00499552, ""Pmin"": 63.2964, ""Pmax"": 550.586, ""c"": -1.2725, ""d"": 27.6518}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,erf_result.xlsx,ms,W,mJ,J
+LAYER_NORM,asymmetric,"{""b"": 0.00538381, ""Pmin"": 63.5845, ""Pmax"": 513.813, ""d"": 15.8803, ""aN"": 2.41765e-06, ""aM"": 2.85593e-06, ""aMN"": 3.56326e-12, ""cN"": -0.947821, ""cM"": -0.49298}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,layer_norm_result_asymmetric.xlsx,ms,W,mJ,J
+POW,symmetric,"{""a"": 1.30003e-09, ""b"": 0.00557941, ""Pmin"": 62.7531, ""Pmax"": 415.721, ""c"": -1.29888, ""d"": 29.0723}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,pow_result.xlsx,ms,W,mJ,J
+CAT,symmetric,"{""a"": 2.72884e-09, ""b"": 0.00494385, ""Pmin"": 58.5417, ""Pmax"": 351.322, ""c"": -1.52265, ""d"": 32.389}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,cat_result.xlsx,ms,W,mJ,J
+EMBEDDING,asymmetric,"{""b"": 0.00121189, ""Pmin"": 47.167, ""Pmax"": 454.384, ""d"": 33.9716, ""aN"": 6.76365e-09, ""aM"": 8.36773e-06, ""aMN"": 0.0, ""cN"": -0.0348264, ""cM"": -3.05941}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,embedding_result_asymmetric.xlsx,ms,W,mJ,J
+SLICE,constant,"{""t_avg"": 0.00271925, ""P_avg"": 54.7875}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,slice_result_constant.xlsx,ms,W,mJ,J
+EXPAND,constant,"{""t_avg"": 0.00184319, ""P_avg"": 53.633}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,expand_result_constant.xlsx,ms,W,mJ,J
+DIV,symmetric,"{""a"": 1.91301e-09, ""b"": 0.00517741, ""Pmin"": 59.6176, ""Pmax"": 475.238, ""c"": -1.2691, ""d"": 27.334}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,div_result.xlsx,ms,W,mJ,J
+ADD,symmetric,"{""a"": 1.91941e-09, ""b"": 0.0046922, ""Pmin"": 56.7262, ""Pmax"": 410.776, ""c"": -1.31213, ""d"": 28.4027}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,add_result.xlsx,ms,W,mJ,J
+SIGMOID,symmetric,"{""a"": 1.37637e-09, ""b"": 0.00446598, ""Pmin"": 63.3293, ""Pmax"": 544.362, ""c"": -1.10708, ""d"": 23.9914}",生产实习资料汇总-杨济源\算子集\operator_parameters.csv,sigmoid_result.xlsx,ms,W,mJ,J

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "models": 7,
+  "conditions": 14,
+  "graph_calls": 26074,
+  "function_entries": 26,
+  "scan_records": 1368,
+  "window_references_verified": 14,
+  "max_prediction_difference_j": 4.440892098500626e-16,
+  "held_out_mae_j": 0.11782755363587437,
+  "coefficient": 2.294803618996333e-07,
+  "scope": "offline archived replay; no new GPU measurement or operator refit"
+}

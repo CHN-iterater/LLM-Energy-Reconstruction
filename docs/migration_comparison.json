@@ -1,0 +1,114 @@
+[
+  {
+    "model": "deepseek-coder-7b-instruct-v1.5",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "deepseek-coder-7b-instruct-v1.5",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 8.881784197001252e-16
+  },
+  {
+    "model": "gemma-2-2b-it",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 0.0
+  },
+  {
+    "model": "gemma-2-2b-it",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "Llama-3.1-8B-Instruct",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "Llama-3.1-8B-Instruct",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "Mistral-7B-Instruct-v0.3",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "Mistral-7B-Instruct-v0.3",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 4.440892098500626e-16
+  },
+  {
+    "model": "opt-125m",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 0.0
+  },
+  {
+    "model": "opt-125m",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 5.551115123125783e-17
+  },
+  {
+    "model": "Qwen3-0.6B",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 0.0
+  },
+  {
+    "model": "Qwen3-0.6B",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 0.0
+  },
+  {
+    "model": "TinyLlama-1.1B-Chat-v1.0",
+    "condition": "full_prompt_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 2.220446049250313e-16
+  },
+  {
+    "model": "TinyLlama-1.1B-Chat-v1.0",
+    "condition": "single_token_probe_no_cache",
+    "calls_equal": true,
+    "groups_equal": true,
+    "structures_equal": true,
+    "prediction_difference_j": 2.220446049250313e-16
+  }
+]

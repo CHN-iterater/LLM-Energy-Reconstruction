@@ -1,0 +1,119 @@
+{
+  "bundled_sha256": {
+    "expected_predictions.csv": "bdb3841d3708fa197880fe79af40ae58aba5104e839956f4cd91eb45764283bf",
+    "graphs/deepseek-coder-7b-instruct-v1.5_graph.json.gz": "b4a649f8f44aae40dc1c26e93f04394bf26263e67a611028f636e9b091284031",
+    "graphs/gemma-2-2b-it_graph.json.gz": "4b828ab88e4ccad16e18c3e1db740ccb32342448d80895474281859f2b8cadc2",
+    "graphs/llama-3.1-8b-instruct_graph.json.gz": "3298372ca109bfa55f33df647eabe9b82bf32d5a7955092c5cac9ede64b058a3",
+    "graphs/mistral-7b-instruct-v0.3_graph.json.gz": "95bc1b799e25e297da530a3fcf91f873c8e6038e09bae75f64da9af890c365d3",
+    "graphs/opt-125m_graph.json.gz": "55e873bf46dcb6e4642d7f5c2e1191bd20fafed046cfc919ef1d726b63f9614d",
+    "graphs/qwen3-0.6b_graph.json.gz": "9cc26b753012b074db987acf3e1e814444f76834d99bbacc5840a8bf6ff8d2e2",
+    "graphs/tinyllama-1.1b-chat-v1.0_graph.json.gz": "89214e37d4aa1db7404d126c0c906e71f5c44bc6f8cd05e25fa73772655879c5",
+    "models_compatible.json": "87db4768ad30b541acc7e3fc853ff2b9929f4f531eb2bcd6d2978c962f42631e",
+    "models_selected.json": "a514a38e8c7ca5b8847a7a10e39d7600ec87f12b88f5c289b2698d307cc75640",
+    "operator_parameters_original.csv": "462382dcbfb8efb4ca94ac3b5f90342b60401b5880fb0535cf5d976ef4dfc1f9",
+    "operator_scans.csv": "3e0d6ced172c0a1c3617b6a15b72c7bdabe33c1a985f124579e42244e5062e54",
+    "source_calibration.json": "265e548064efa7cb83a831f0ebf09b7523115efc70215a390a3472142690cb03",
+    "windows/deepseek-coder-7b-instruct-v1.5_summary.txt": "abbfb6b18f284b9f5628cc40c735ce16cc55a6c2a5c5e0f5db7dad6d82aab693",
+    "windows/deepseek-coder-7b-instruct-v1.5_timestamps.txt": "e9551b5cd50b4e19867e6867a2e899e2597f6a54127f132419706a5c6b626648",
+    "windows/gemma-2-2b-it_summary.txt": "b09727f82be01a04c902471813de3683c5649508607b67ad72187e8e6cd8ff51",
+    "windows/gemma-2-2b-it_timestamps.txt": "9fe352fd5449acee77c6730a1146160bf4caaba618c077415a0e30a488875b6e",
+    "windows/llama-3.1-8b-instruct_summary.txt": "85d5d69f51482e3d04b4d1d7678fee695dcd4a518aa141ded86055628e590e1a",
+    "windows/llama-3.1-8b-instruct_timestamps.txt": "97c56f06ec5b767b70a492d341140fd4a6128d27694925c6547b47f4c0167dd8",
+    "windows/mistral-7b-instruct-v0.3_summary.txt": "9f7f7a6380f68cbdfac7c2915a30db63c7729892385a83e0db323510dc74139a",
+    "windows/mistral-7b-instruct-v0.3_timestamps.txt": "2e7b3e32820f6f1b5280ba4fd65cce28bd859204174114cc6d4d3f0c09b16ee3",
+    "windows/opt-125m_summary.txt": "ece9d23b03c06933eda5db06a24a6db8cc548ab127b30250c1b26969f221dd15",
+    "windows/opt-125m_timestamps.txt": "5c83643622b82abae80c756a78a9386b173c03aaa558b04f724aa95da951b964",
+    "windows/qwen3-0.6b_summary.txt": "8fadf5ed89d4911ca053e296d2d6e64d16c140c2e063836b3e4d3cb280401baf",
+    "windows/qwen3-0.6b_timestamps.txt": "5386d24f3c861559dd427671a4715c89439d986eb062870a84c0fb669495c2bd",
+    "windows/tinyllama-1.1b-chat-v1.0_summary.txt": "5d3bdb2d392f64d295ff60cf92e0562ee060e3b6244f3904b7028e4f93a1a3ac",
+    "windows/tinyllama-1.1b-chat-v1.0_timestamps.txt": "980370130beacb6c33e7324ef96780a472089aa48f2b0c8fe9e149a4c489a7c7",
+    "workbook_selection.csv": "663a1be58db4c337e4142243d65586b8f165e51fb0493a6a34bdac3fd8468a3c"
+  },
+  "archived_sources": [
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/deepseek-coder-7b-instruct-v1.5_20260724_135506/graph.json",
+      "sha256": "1df534d34a377183940abcf8da07a83ab0b2e4b44c6df63d5fe74fdfcdf20e8b"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/deepseek-coder-7b-instruct-v1.5_20260724_135506/timestamps.txt",
+      "sha256": "e9551b5cd50b4e19867e6867a2e899e2597f6a54127f132419706a5c6b626648"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/deepseek-coder-7b-instruct-v1.5_20260724_135506/summary.txt",
+      "sha256": "abbfb6b18f284b9f5628cc40c735ce16cc55a6c2a5c5e0f5db7dad6d82aab693"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/gemma-2-2b-it_20260724_152117/graph.json",
+      "sha256": "31c927bd5dc2fee10dcd6f54c5741e8da4780f26451b0e73eda7ae22ff8d4a15"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/gemma-2-2b-it_20260724_152117/timestamps.txt",
+      "sha256": "9fe352fd5449acee77c6730a1146160bf4caaba618c077415a0e30a488875b6e"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/gemma-2-2b-it_20260724_152117/summary.txt",
+      "sha256": "b09727f82be01a04c902471813de3683c5649508607b67ad72187e8e6cd8ff51"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Llama-3.1-8B-Instruct_20260724_141535/graph.json",
+      "sha256": "6d662937b29bcaa30857977b858ef7d4b28039729795cf749342a7e1a3ff2f78"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Llama-3.1-8B-Instruct_20260724_141535/timestamps.txt",
+      "sha256": "97c56f06ec5b767b70a492d341140fd4a6128d27694925c6547b47f4c0167dd8"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Llama-3.1-8B-Instruct_20260724_141535/summary.txt",
+      "sha256": "85d5d69f51482e3d04b4d1d7678fee695dcd4a518aa141ded86055628e590e1a"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Mistral-7B-Instruct-v0.3_20260724_155221/graph.json",
+      "sha256": "b0d1a4b73a7b231085d130a80574f84b2722619d6e6ad41c77322056f14d3364"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Mistral-7B-Instruct-v0.3_20260724_155221/timestamps.txt",
+      "sha256": "2e7b3e32820f6f1b5280ba4fd65cce28bd859204174114cc6d4d3f0c09b16ee3"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Mistral-7B-Instruct-v0.3_20260724_155221/summary.txt",
+      "sha256": "9f7f7a6380f68cbdfac7c2915a30db63c7729892385a83e0db323510dc74139a"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/opt-125m_20260724_144727/graph.json",
+      "sha256": "d687ac099c9a042d13be421b707e1809b2d361cfae003ed9eac7f40c96497e92"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/opt-125m_20260724_144727/timestamps.txt",
+      "sha256": "5c83643622b82abae80c756a78a9386b173c03aaa558b04f724aa95da951b964"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/opt-125m_20260724_144727/summary.txt",
+      "sha256": "ece9d23b03c06933eda5db06a24a6db8cc548ab127b30250c1b26969f221dd15"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Qwen3-0.6B_20260724_134508/graph.json",
+      "sha256": "b7e427c44e1d7f7e22631078280a23497ec14ca2d89d7a9e003213abdc5721e4"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Qwen3-0.6B_20260724_134508/timestamps.txt",
+      "sha256": "5386d24f3c861559dd427671a4715c89439d986eb062870a84c0fb669495c2bd"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/Qwen3-0.6B_20260724_134508/summary.txt",
+      "sha256": "8fadf5ed89d4911ca053e296d2d6e64d16c140c2e063836b3e4d3cb280401baf"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/TinyLlama-1.1B-Chat-v1.0_20260724_153707/graph.json",
+      "sha256": "bdeff394fca17d2ae1dbd3e4630ad93c7326fc7995ac59eb5dffab8f0f1eeb86"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/TinyLlama-1.1B-Chat-v1.0_20260724_153707/timestamps.txt",
+      "sha256": "980370130beacb6c33e7324ef96780a472089aa48f2b0c8fe9e149a4c489a7c7"
+    },
+    {
+      "path": "生产实习资料汇总-杨济源/output_Final/TinyLlama-1.1B-Chat-v1.0_20260724_153707/summary.txt",
+      "sha256": "5d3bdb2d392f64d295ff60cf92e0562ee060e3b6244f3904b7028e4f93a1a3ac"
+    }
+  ],
+  "status": "byte-preserved inputs, gzip graphs; no new measurement"
+}

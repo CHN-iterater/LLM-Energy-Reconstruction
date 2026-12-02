@@ -1,0 +1,60 @@
+Model: opt-125m
+Prompt: "What's the capital of France?"
+Answer: "France is the capital of the UK.
+I'm not sure what you mean.
+I"
+Prompt tokens: 8  |  Generated tokens: 20
+
+Phase                     Ops           FLOPs    Mem(MB)       AI
+----------------------------------------------------------------
+Prefill                   427   1,980,315,648     255.82     7.74
+Decode x20                427   4,945,507,200    4967.30     1.00
+----------------------------------------------------------------
+Total                    8967   6,925,822,848    5223.12
+
+Layer hierarchy (5 blocks):
+  opt-125m [model] (845 ops)
+    embedding [embedding] (136 ops)
+      layer_0_attn [attention] (32 ops)
+      layer_0_mlp [mlp] (36 ops)
+    layer_1 [transformer_block] (140 ops)
+      layer_1_attn [attention] (34 ops)
+      layer_1_mlp [mlp] (36 ops)
+    layer_2 [transformer_block] (140 ops)
+      layer_2_attn [attention] (34 ops)
+      layer_2_mlp [mlp] (36 ops)
+    layer_3 [transformer_block] (140 ops)
+      layer_3_attn [attention] (34 ops)
+      layer_3_mlp [mlp] (36 ops)
+    layer_4 [transformer_block] (140 ops)
+      layer_4_attn [attention] (34 ops)
+      layer_4_mlp [mlp] (36 ops)
+    layer_5 [transformer_block] (140 ops)
+      layer_5_attn [attention] (34 ops)
+      layer_5_mlp [mlp] (36 ops)
+    lm_head [lm_head] (9 ops)
+
+Parallelism:  Max=6 ops/level, Avg=2.69, Critical=317 steps
+KV cache:    12 layers, 190 cross-input edges
+Roofline:    Prefill AI=7.74, MEMORY BOUND (vs H100)
+    GPU time: Prefill=7.12ms, Decode=5.48ms
+    GPU memory: 0MB
+    Achieved BW: 40 GB/s (1% of H100)
+    Throughput: 3651.0 tokens/s
+
+  Operator                      Count
+  -----------------------------------
+  RESHAPE                         194
+  ADD                             170
+  GEMM                            146
+  TRANSPOSE                       122
+  LAYER_NORM                       50
+  LINEAR                           48
+  MUL                              24
+  SOFTMAX                          24
+  ISNAN                            24
+  WHERE                            24
+  RELU                             24
+  EMBEDDING                         4
+  -----------------------------------
+  Total                           854

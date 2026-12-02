@@ -1,0 +1,1094 @@
+{
+  "schema": "operator_energy_models_v2",
+  "units": {
+    "time": "ms",
+    "power": "W",
+    "energy": "J"
+  },
+  "seed": 20261118,
+  "outer_folds": 5,
+  "inner_folds": 3,
+  "grouping": "exact N,M,K within each formula; duplicate configurations never cross folds",
+  "model_selection": "inner log-energy RMSE; simplest within 2% of best; outer test fold never used",
+  "data_sha256": "3e0d6ced172c0a1c3617b6a15b72c7bdabe33c1a985f124579e42244e5062e54",
+  "initial_parameter_sha256": "462382dcbfb8efb4ca94ac3b5f90342b60401b5880fb0535cf5d976ef4dfc1f9",
+  "status": "offline archival scan refitting; no new GPU measurements",
+  "models": {
+    "ADD": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005773031581491939,
+          1.813263392582803e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 55.46757477411554,
+        "amplitude": 423.7684900393683,
+        "bias": -22.747452438293877,
+        "slopes": [
+          1.0416501280929331
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "CAST": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.014545790604394428,
+          4.5854161982294436e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 54.253454044567704,
+        "amplitude": 372.0380805243191,
+        "bias": -20.808277971170117,
+        "slopes": [
+          0.9639481210747153
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "CAT": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.006809379296162979,
+          2.5252974089671622e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 55.87558685338333,
+        "amplitude": 363.8291455302674,
+        "bias": -22.93060627272015,
+        "slopes": [
+          1.0699816981543422
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "DIV": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.006358468494271051,
+          1.8009863241554104e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 57.80172637580898,
+        "amplitude": 491.3162471399524,
+        "bias": -21.785852046370874,
+        "slopes": [
+          1.0014046992722505
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "EMBEDDING": {
+      "variant": "compatible",
+      "family": "asymmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "n",
+          "m",
+          "nm"
+        ],
+        "coefficients": [
+          0.007260448763832926,
+          5.933780300328853e-19,
+          4.2410368395331455e-06,
+          2.0215004471767544e-21
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_n",
+          "log_m"
+        ],
+        "base": 50.69660321642083,
+        "amplitude": 451.744647180291,
+        "bias": -41.05679992576204,
+        "slopes": [
+          0.07979786543421166,
+          3.681089094059618
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "ERF": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.006059586775939575,
+          1.246396919475464e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 59.10852462780543,
+        "amplitude": 571.2460080045256,
+        "bias": -21.004422642634186,
+        "slopes": [
+          0.9617968849965798
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "EXPAND": {
+      "variant": "compatible",
+      "family": "constant",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one"
+        ],
+        "coefficients": [
+          0.0018423238110169987
+        ]
+      },
+      "power": {
+        "kind": "constant",
+        "value": 53.630691591071184
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "GEMM": {
+      "variant": "compatible",
+      "family": "3d",
+      "requires_k": true,
+      "time": {
+        "terms": [
+          "one",
+          "nmk"
+        ],
+        "coefficients": [
+          0.011339338308424676,
+          3.292206633362367e-12
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 63.229133878925374,
+        "amplitude": 549.1498575132902,
+        "bias": -15.812253898840638,
+        "slopes": [
+          0.5671236693295493
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max": [
+          33554432.0,
+          33554432.0,
+          33554432.0
+        ]
+      },
+      "n_records": 262,
+      "n_configurations": 262,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "ISNAN": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005810252261497866,
+          8.89747837561607e-10
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 56.15235277915752,
+        "amplitude": 437.49235353214675,
+        "bias": -22.857658639310095,
+        "slopes": [
+          1.004157977052523
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "LAYER_NORM": {
+      "variant": "compatible",
+      "family": "asymmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "n",
+          "m",
+          "nm"
+        ],
+        "coefficients": [
+          0.009807237752020031,
+          2.962064189033076e-07,
+          6.460489848347346e-07,
+          1.915719312294695e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_n",
+          "log_m"
+        ],
+        "base": 57.85537869153449,
+        "amplitude": 526.0396628656079,
+        "bias": -16.511300607466527,
+        "slopes": [
+          0.974196260406061,
+          0.513933693876713
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "LINEAR": {
+      "variant": "compatible",
+      "family": "3d",
+      "requires_k": true,
+      "time": {
+        "terms": [
+          "one",
+          "nmk"
+        ],
+        "coefficients": [
+          0.012168664597185434,
+          3.2396434741837013e-12
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 85.64892238678377,
+        "amplitude": 535.3973868795874,
+        "bias": -34.165251208848225,
+        "slopes": [
+          1.1405445068694122
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          262144.0
+        ]
+      },
+      "n_records": 55,
+      "n_configurations": 55,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "MUL": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005995318327584998,
+          1.810069151377195e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 56.80454232253825,
+        "amplitude": 412.1239940706995,
+        "bias": -24.093965300653394,
+        "slopes": [
+          1.1063579754202926
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "NEG": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.0058116262269810115,
+          1.216869824384956e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 57.19621580770656,
+        "amplitude": 399.5957648726504,
+        "bias": -23.45483562188435,
+        "slopes": [
+          1.050999670598966
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "POW": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.006598155182453418,
+          1.2129881451911634e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 61.58998079234866,
+        "amplitude": 425.95065734657044,
+        "bias": -24.882999476396105,
+        "slopes": [
+          1.1048219120166565
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "RECIPROCAL": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.01900203456238466,
+          3.6392199862254615e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 63.760624603154966,
+        "amplitude": 432.25000092756875,
+        "bias": -26.025308022150032,
+        "slopes": [
+          1.174652404809214
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "REDUCEMEAN": {
+      "variant": "compatible",
+      "family": "asymmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "n",
+          "m",
+          "nm"
+        ],
+        "coefficients": [
+          0.008061183743036862,
+          1.5648551482108298e-07,
+          3.1978098404312174e-08,
+          6.551051298549796e-10
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_n",
+          "log_m"
+        ],
+        "base": 62.85667068135149,
+        "amplitude": 466.4224456106235,
+        "bias": -20.505856734522272,
+        "slopes": [
+          0.6966110660095199,
+          0.9817578282956948
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          5931642.0,
+          5931642.0,
+          0.0
+        ]
+      },
+      "n_records": 87,
+      "n_configurations": 71,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "RELU": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005931794157745017,
+          1.212164559335128e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 63.20139593674884,
+        "amplitude": 430.9189100256207,
+        "bias": -23.324887899015565,
+        "slopes": [
+          1.04504406009208
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "RESHAPE": {
+      "variant": "compatible",
+      "family": "constant",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one"
+        ],
+        "coefficients": [
+          0.0017806969468065342
+        ]
+      },
+      "power": {
+        "kind": "constant",
+        "value": 48.642436934045094
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "SIGMOID": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005348329982204501,
+          1.2954492359828857e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 61.438315110544735,
+        "amplitude": 556.8858676605157,
+        "bias": -20.957092105987556,
+        "slopes": [
+          0.9631015108402572
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "SLICE": {
+      "variant": "compatible",
+      "family": "constant",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one"
+        ],
+        "coefficients": [
+          0.002718239145134079
+        ]
+      },
+      "power": {
+        "kind": "constant",
+        "value": 54.78118884012489
+      },
+      "calibration_range": {
+        "min": [
+          2.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 36,
+      "n_configurations": 36,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "SOFTMAX": {
+      "variant": "compatible",
+      "family": "asymmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "n",
+          "m",
+          "nm"
+        ],
+        "coefficients": [
+          0.0031460934805637663,
+          1.5703966154844598e-06,
+          2.8503084621982278e-06,
+          1.170940205832094e-10
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_n",
+          "log_m"
+        ],
+        "base": 58.333808647827134,
+        "amplitude": 537.5594603375645,
+        "bias": -16.964825407829668,
+        "slopes": [
+          0.8659448745758607,
+          0.6929431673876533
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          8388608.0,
+          8388608.0,
+          0.0
+        ]
+      },
+      "n_records": 145,
+      "n_configurations": 137,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "SQRT": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.018231044986405168,
+          3.6479475764700026e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 62.65899675531772,
+        "amplitude": 431.7467339110366,
+        "bias": -24.186868786500522,
+        "slopes": [
+          1.0914753357440565
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "TANH": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.005364242582687577,
+          1.236574519727911e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 54.59015246289453,
+        "amplitude": 567.9077928831714,
+        "bias": -19.483925951407453,
+        "slopes": [
+          0.8834897444745515
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "TRANSPOSE": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.00915542371435484,
+          6.8007952924113905e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 55.45789725020978,
+        "amplitude": 399.09914594238927,
+        "bias": -17.58370719901678,
+        "slopes": [
+          0.8676569143278262
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 41,
+      "n_configurations": 38,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "TRANSPOSE2RESHAPE": {
+      "variant": "compatible",
+      "family": "constant",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one"
+        ],
+        "coefficients": [
+          0.0026984960886698543
+        ]
+      },
+      "power": {
+        "kind": "constant",
+        "value": 55.88609441222961
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 39,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    },
+    "WHERE": {
+      "variant": "compatible",
+      "family": "symmetric",
+      "requires_k": false,
+      "time": {
+        "terms": [
+          "one",
+          "nm"
+        ],
+        "coefficients": [
+          0.013175251544525528,
+          2.9505260822535825e-09
+        ]
+      },
+      "power": {
+        "kind": "logistic",
+        "terms": [
+          "log_volume"
+        ],
+        "base": 60.96502608291261,
+        "amplitude": 403.72067124824866,
+        "bias": -26.843554192718543,
+        "slopes": [
+          1.2268626442639219
+        ]
+      },
+      "calibration_range": {
+        "min": [
+          1.0,
+          1.0,
+          0.0
+        ],
+        "max": [
+          262144.0,
+          262144.0,
+          0.0
+        ]
+      },
+      "n_records": 37,
+      "n_configurations": 37,
+      "objective": "configuration-weighted soft_l1 log residuals; f_scale=0.1; nonnegative coefficients"
+    }
+  }
+}

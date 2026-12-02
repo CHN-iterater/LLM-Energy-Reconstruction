@@ -1,0 +1,4 @@
+operator,in_n,in_m,in_k,out_n,out_m,out_k
+ADD,32,1024,0,32,1024,0
+GEMM,32,128,64,32,128,0
+SOFTMAX,32,1024,0,32,1024,0
