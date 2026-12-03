@@ -33,3 +33,10 @@ llm_energy = ["data/paper_v5/*.json", "data/paper_v5/*.csv", "data/paper_v5/grap
 [tool.pytest.ini_options]
 pythonpath = ["src"]
 testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py310"
+
+[tool.ruff.lint]
+# Keep the validated rule set stable across Ruff default-rule changes.
+select = ["E4", "E7", "E9", "F"]
