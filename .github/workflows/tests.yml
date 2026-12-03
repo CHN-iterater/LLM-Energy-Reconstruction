@@ -10,6 +10,9 @@ jobs:
         python-version: ['3.10', '3.12', '3.13']
     steps:
       - uses: actions/checkout@v4
+        env:
+          # Match the remote object format when checkout initializes Git.
+          GIT_DEFAULT_HASH: sha256
       - uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
